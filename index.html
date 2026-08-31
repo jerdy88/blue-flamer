@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Blue Flamers — 24 Hours of Lemons</title>
+<meta name="description" content="A MINI Cooper tribute to the 1970 Blue Flame rocket car, powered by natural gas made the old-fashioned way. 622.4 mph. Texas.">
+<meta property="og:title" content="The Blue Flamers — 24 Hours of Lemons">
+<meta property="og:description" content="Powered by natural gas made the old-fashioned way. A tribute to the 622.4 mph Blue Flame, in a MINI Cooper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#1462BD;
+    --navy:#0B2A57;
+    --ice:#DCEBFA;
+    --teal:#2E6B78;
+    --paper:#F7F9FC;
+    --ink:#101820;
+    --measure:40rem;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"Barlow",system-ui,sans-serif;
+    font-size:1.0625rem;
+    line-height:1.55;
+    color:var(--ink);
+    background:var(--paper);
+  }
+  a{color:var(--blue)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+  .hero{
+    position:relative;
+    color:#fff;
+    background:linear-gradient(112deg,#ffffff 0%,#eaf3fc 18%,#8fbaf0 40%,var(--blue) 62%,var(--navy) 100%);
+    padding:clamp(3rem,10vw,6rem) 1.25rem clamp(2.5rem,8vw,4rem);
+    overflow:hidden;
+  }
+  .hero-inner{max-width:var(--measure);margin:0 auto}
+  .wordmark{
+    font-family:"Anton",Impact,sans-serif;
+    font-size:clamp(3.6rem,15vw,8.5rem);
+    line-height:.86;
+    letter-spacing:-.01em;
+    margin:0;
+    text-transform:uppercase;
+    color:var(--navy);
+  }
+  .wordmark span{display:block}
+  .wordmark .w2{color:#fff}
+  .speed{
+    margin:1.5rem 0 0;
+    font-family:"Anton",Impact,sans-serif;
+    font-size:clamp(2.2rem,9vw,4.5rem);
+    line-height:1;
+    color:#fff;
+    display:flex;
+    align-items:baseline;
+    gap:.35rem;
+  }
+  .speed small{
+    font-family:"Barlow",sans-serif;
+    font-weight:500;
+    font-size:.32em;
+    letter-spacing:.06em;
+    color:var(--ice);
+  }
+  .tag{
+    margin:1.25rem 0 0;
+    max-width:32rem;
+    font-size:1.2rem;
+    font-weight:500;
+    color:#fff;
+  }
+  .flame{
+    position:absolute;
+    right:-4vw;
+    bottom:-8vw;
+    width:clamp(220px,46vw,420px);
+    height:auto;
+    opacity:.9;
+    pointer-events:none;
+  }
+
+  main{max-width:var(--measure);margin:0 auto;padding:0 1.25rem 4rem}
+  section{padding:2.75rem 0 0}
+  h2{
+    font-family:"Anton",Impact,sans-serif;
+    font-size:clamp(1.8rem,6vw,2.5rem);
+    line-height:1;
+    margin:0 0 1rem;
+    color:var(--navy);
+    letter-spacing:.005em;
+  }
+  p{margin:0 0 1rem}
+  .lede{font-size:1.2rem;font-weight:500}
+
+  .pitch{
+    margin-top:2.75rem;
+    padding:1.5rem 1.25rem 1rem;
+    background:var(--ice);
+    border-left:.5rem solid var(--blue);
+  }
+  .pitch h2{margin-bottom:.75rem}
+  .pitch p:last-child{margin-bottom:0}
+
+  .doors{
+    margin:1rem 0 0;
+    padding:0;
+    list-style:none;
+    display:grid;
+    gap:1rem;
+  }
+  .doors li{
+    background:var(--navy);
+    color:#fff;
+    padding:1.25rem 1.25rem 1.1rem;
+    border-left:.5rem solid var(--blue);
+  }
+  .doors b{
+    display:block;
+    font-family:"Anton",Impact,sans-serif;
+    font-weight:400;
+    font-size:2.8rem;
+    line-height:1;
+    color:var(--ice);
+    margin-bottom:.35rem;
+  }
+  .doors p{margin:0;color:#e9f1fb;font-size:1rem}
+  .fine{font-size:.9rem;color:#4b5a6b}
+
+  .build{padding-left:1.1rem;margin:0 0 1rem}
+  .build li{margin:.35rem 0}
+
+  .sponsors{
+    display:flex;flex-wrap:wrap;gap:.6rem .9rem;
+    padding:0;margin:0 0 .75rem;list-style:none;
+  }
+  .sponsors li{
+    font-family:"Anton",Impact,sans-serif;
+    font-size:1.05rem;
+    letter-spacing:.02em;
+    color:var(--teal);
+    border:2px solid var(--teal);
+    padding:.35rem .6rem;
+    text-transform:uppercase;
+  }
+
+  footer{
+    margin-top:3rem;
+    padding:2rem 1.25rem 3rem;
+    background:var(--navy);
+    color:var(--ice);
+    font-size:.95rem;
+  }
+  footer .inner{max-width:var(--measure);margin:0 auto}
+  footer a{color:#fff}
+  @media (prefers-reduced-motion:no-preference){
+    .flame{animation:flicker 3.2s ease-in-out infinite alternate}
+    @keyframes flicker{from{transform:translateY(0) scale(1)}to{transform:translateY(-6px) scale(1.02)}}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1 class="wordmark"><span>The Blue</span><span class="w2">Flamers</span></h1>
+    <p class="speed">622.4 <small>mph</small></p>
+    <p class="tag">A MINI Cooper tribute to the fastest natural-gas vehicle in history. Fuel produced in-house, the old-fashioned way.</p>
+  </div>
+  <svg class="flame" viewBox="0 0 200 260" aria-hidden="true">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#0B2A57"/>
+        <stop offset=".45" stop-color="#1462BD"/>
+        <stop offset="1" stop-color="#DCEBFA"/>
+      </linearGradient>
+      <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#1462BD"/>
+        <stop offset="1" stop-color="#ffffff"/>
+      </linearGradient>
+    </defs>
+    <path fill="url(#g1)" d="M100 255c-52 0-78-34-78-74 0-38 27-58 34-92 12 20 12 42 6 58 14-8 22-30 20-55 22 22 30 44 30 58 6-10 10-24 8-40 26 26 40 56 40 78 0 38-24 67-60 67z"/>
+    <path fill="url(#g2)" d="M100 240c-24 0-38-18-38-40 0-20 14-30 18-48 6 10 8 22 5 32 8-4 12-16 11-28 10 12 15 24 15 32 4-6 6-13 5-22 12 14 20 30 20 42 0 20-12 32-36 32z"/>
+  </svg>
+</header>
+
+<main>
+  <section class="pitch">
+    <h2>What we told the judges</h2>
+    <p>THE BLUE FLAMER: a tribute to the 1970 Blue Flame, the natural-gas-powered rocket car that hit 622.4 mph at Bonneville and held the land speed record for 13 years. Ours is a MINI Cooper R53 in 1978 Trans Am blue with a 3D-printed phoenix on the hood. Car number: 622.4 (mph in small letters).</p>
+    <p>Natural gas is methane. Our team captain is an 82nd Airborne veteran who was famous from high school through the barracks for lighting his farts on fire. His nickname was the Blue Flamer. This car runs on natural gas made the old-fashioned way. Proudly sponsored by the American Gas Association (different Americans, different gas).</p>
+    <p>Educational payload: the US supply chain leaks about 2.3% of all gas produced as raw methane, which is 80x more potent than CO2 over 20 years. We'll paint the leakage numbers on the doors so you learn something while you laugh at us.</p>
+    <p>Paddock program: the Flatulence &amp; Flavor Cookoff (best chili wins, judged on both criteria), and live ignition demonstrations with a fire extinguisher and a safety officer who has already regretted volunteering.</p>
+    <p>Two years of driveway rebuild, a home-welded cage, and 3D-printed body panels from LiDAR scans because we couldn't afford real ones. We go fast, we go loud, and our fuel source improves with beans.</p>
+  </section>
+
+  <section>
+    <h2>The fastest fart in Texas</h2>
+    <p class="lede">On October 23, 1970, Gary Gabelich drove the Blue Flame to 622.4 mph at Bonneville. The car was powered by liquefied natural gas. The record stood for thirteen years.</p>
+    <p>Natural gas is methane. Our team captain, a veteran of the 82nd Airborne Division, spent high school and the barracks proving that methane can be ignited on demand. His nickname followed him for thirty years. Now it is on a car.</p>
+    <p>The Blue Flamer is a MINI Cooper R53 painted 1978 Trans Am blue, wearing a 3D-printed phoenix on the hood and the number 622.4 on the doors. It runs on natural gas made the old-fashioned way.</p>
+  </section>
+
+  <section>
+    <h2>Painted on the doors</h2>
+    <p>The joke is dumb. The numbers are real, and they're going on the car so you learn something while you laugh at us.</p>
+    <ul class="doors">
+      <li><b>2.3%</b><p>of all US natural gas production leaks straight into the air as methane before anyone burns it.</p></li>
+      <li><b>80×</b><p>more potent than CO₂ at trapping heat over a 20-year window.</p></li>
+      <li><b>$2 billion</b><p>worth of gas lost every year. Enough to heat ten million homes. Leaking, for nothing.</p></li>
+    </ul>
+    <p class="fine">Sources: Alvarez et al., <em>Science</em> (2018); IPCC AR6. We'll cite them on the rear bumper too.</p>
+  </section>
+
+  <section>
+    <h2>Paddock program</h2>
+    <p><strong>The Flatulence &amp; Flavor Cookoff.</strong> Bring a pot. Entries are judged on taste and on downstream output. Beans are encouraged. Recipes will be published here after each race.</p>
+    <p><strong>Live ignition demonstrations.</strong> Scheduled between sessions. A fire extinguisher will be present. A safety officer will be present and will already regret volunteering.</p>
+    <p><strong>Free methane education.</strong> Ask any crew member where their gas comes from. They will tell you. At length.</p>
+  </section>
+
+  <section>
+    <h2>The car</h2>
+    <p>Two years of driveway rebuild on a 2006 MINI Cooper R53:</p>
+    <ul class="build">
+      <li>Engine and transmission rebuilt</li>
+      <li>All four corners, front suspension, urethane bushings throughout</li>
+      <li>Larger aluminum radiator, opened airbox, one-ball exhaust</li>
+      <li>Custom roll cage, cut and home-welded</li>
+      <li>Race seats, harnesses, kill switch, fire suppression</li>
+      <li>Sunroof delete panel and hood scoop 3D-printed from LiDAR scans of the car, because real ones cost money</li>
+    </ul>
+    <p>Build log and photos coming soon. There are a lot of photos.</p>
+  </section>
+
+  <section>
+    <h2>Proudly sponsored by</h2>
+    <ul class="sponsors">
+      <li>American Gas Association</li>
+      <li>Bumphole Racing</li>
+      <li>Beans of Corpus Christi</li>
+      <li>Methane. It's what's for dinner.</li>
+    </ul>
+    <p class="fine">None of these organizations know we exist. The American Gas Association is not the one you're thinking of. Different Americans, different gas.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="inner">
+    <p>The Blue Flamers race in 24 Hours of Lemons and ChampCar. Home base: Texas.</p>
+    <p>A project of <a href="https://aeyedesigns.com">AEYE Designs</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
